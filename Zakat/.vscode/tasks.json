@@ -1,0 +1,17 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run Zakat Site",
+			"type": "shell",
+			"command": "npx",
+			"args": [
+				"serve",
+				".",
+				"-l",
+				"5173"
+			],
+			"isBackground": true
+		}
+	]
+}

@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f7fafb;
+  --foreground: #1e293b;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 15% 20%, #c3f4ef 0%, transparent 32%),
+    radial-gradient(circle at 85% 5%, #fde0be 0%, transparent 30%),
+    linear-gradient(180deg, #f7fafb 0%, #eef4f8 100%);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), "Segoe UI", sans-serif;
+}
